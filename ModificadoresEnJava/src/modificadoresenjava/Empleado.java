@@ -1,7 +1,5 @@
 package modificadoresenjava;
 
-
-
 public class Empleado {
     
     private String nombre;
@@ -10,7 +8,6 @@ public class Empleado {
     protected String mascota; 
     
     public  Empleado(){
-        
     }
     
     public Empleado(String nombre, String apellido, int sueldo, String mascota){
@@ -19,7 +16,6 @@ public class Empleado {
         this.sueldo=sueldo;
         this.mascota=mascota; 
     }
-    
     
     private int getSueldo(){
         return sueldo;
